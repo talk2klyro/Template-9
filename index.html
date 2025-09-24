@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive Flow Template 2</title>
+<style>
+:root { --bg:#fdf6f0; --accent:#f59e0b; --muted:#6b7280; --card:#fff; --radius:12px; font-family:Inter, system-ui, Arial, sans-serif;}
+body { margin:0; padding:24px; background:var(--bg); color:#111827; text-align:center;}
+.container{max-width:1100px;margin:auto;}
+.hero img{max-width:300px;width:60%;margin:0 auto 12px;display:block;}
+.hero h1{font-size:28px;margin:20px 0;color:#f59e0b;}
+.btn{background:var(--accent);color:#fff;padding:10px 20px;border-radius:var(--radius);text-decoration:none;font-weight:700;cursor:pointer;transition:transform 0.3s;}
+.btn:hover{transform:scale(1.05);}
+.btn-row{margin:14px 0 18px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+.flow-container{display:flex; justify-content:space-around; flex-wrap:wrap; margin-top:24px;}
+.flow-box{min-width:180px; max-width:240px; background:var(--card); border-radius:var(--radius); padding:16px; box-shadow:0 8px 20px rgba(0,0,0,0.06);}
+.flow-box h4{margin-bottom:8px;color:var(--accent);}
+.flow-box p{color:var(--muted); font-size:0.9rem;}
+@media(max-width:720px){.flow-container{flex-direction:column;gap:16px;}.flow-box{max-width:90%;margin:auto;}}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <img src="https://via.placeholder.com/300x100" alt="Logo">
+    <h1>Lorem Ipsum Flow Template</h1>
+    <div class="btn-row">
+      <a href="#" class="btn">Sign Up</a>
+      <a href="#" class="btn">Discover</a>
+    </div>
+  </div>
+
+  <div class="flow-container">
+    <div class="flow-box"><h4>Step 1</h4><p>Lorem ipsum dolor sit.</p></div>
+    <div class="flow-box"><h4>Step 2</h4><p>Consectetur adipiscing.</p></div>
+    <div class="flow-box"><h4>Step 3</h4><p>Sed do eiusmod.</p></div>
+    <div class="flow-box"><h4>Step 4</h4><p>Tempor incididunt.</p></div>
+  </div>
+
+  <div class="btn-row" style="margin-top:20px;">
+    <a href="#" class="btn">Get Started</a>
+  </div>
+</div>
+</body>
+</html>
